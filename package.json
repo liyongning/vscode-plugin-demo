@@ -1,0 +1,34 @@
+{
+  "name": "vscode-plugin-demo",
+  "displayName": "VS Code Plugin Demo",
+  "description": "一个用于入门学习的 VS Code 插件 Demo",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "demo.helloWorld",
+        "title": "Demo: Hello World"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "^18.14.6",
+    "typescript": "^5.3.3"
+  }
+}
